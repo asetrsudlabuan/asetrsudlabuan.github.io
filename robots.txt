@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asetrsudlabuan.github.io/sitemap.xml
+Sitemap: https://asetrsudlabuan.github.io/MEDIKIB/sitemap.xml
